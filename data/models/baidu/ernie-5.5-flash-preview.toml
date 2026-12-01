@@ -1,0 +1,31 @@
+id = "ernie-5.5-flash-preview"
+name = "ERNIE-5.5-Flash-Preview"
+org = "baidu"
+family = "ernie"
+modality = "text"
+open_weights = true
+hf_id = "baidu/ERNIE-5.5-Flash-Preview"
+license = "apache-2.0"
+params = 299559241286
+active_params = 14000000000
+context = 1048576
+languages = [ "en", "zh" ]
+release_date = "2026-11-23"
+hf_downloads_30d = 5959
+hf_likes = 512
+
+[architecture]
+n_layers = 43
+hidden_size = 4096
+n_heads = 64
+n_kv_heads = 1
+head_dim = 512
+vocab_size = 201216
+moe_experts = 512
+moe_active_experts = 10
+
+[source]
+url = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+as_of = "2026-12-01"
+note = "synced from HF Hub API"
+
