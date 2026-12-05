@@ -1,15 +1,11 @@
 model_id = "qwen3-asr-flash"
 name = "Qwen3-ASR Flash"
 modality = "audio"
-status = "active"
+status = "deprecated"
 context = 53248
 max_output = 4096
 knowledge_cutoff = "2024-04"
 release_date = "2025-09-08"
-
-[pricing]
-input_per_mtok = 0.035
-output_per_mtok = 0.035
 
 [capabilities]
 tool_call = false
@@ -20,6 +16,6 @@ caching = false
 
 [source]
 url = "https://models.dev"
-as_of = "2026-08-22"
+as_of = "2026-12-05"
 note = "synced from models.dev (MIT)"
 

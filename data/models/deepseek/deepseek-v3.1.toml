@@ -6,12 +6,12 @@ modality = "text"
 open_weights = true
 hf_id = "deepseek-ai/DeepSeek-V3.1"
 license = "mit"
-params = 684531386000
+params = 684489845504
 active_params = 37000000000
 context = 131072
 release_date = "2025-08-21"
-hf_downloads_30d = 231614
-hf_likes = 826
+hf_downloads_30d = 390333
+hf_likes = 835
 
 [architecture]
 n_layers = 61
@@ -25,11 +25,11 @@ moe_active_experts = 8
 
 [source]
 url = "https://huggingface.co/deepseek-ai/DeepSeek-V3.1"
-as_of = "2026-08-22"
+as_of = "2026-12-05"
 note = "synced from HF Hub API"
 
 [benchmarks.lmarena-text]
-score = 1419.5
+score = 1419.8
 source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
-as_of = "2026-07-16"
+as_of = "2026-11-22"
 

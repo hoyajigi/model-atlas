@@ -1,7 +1,7 @@
 model_id = "qwen-max"
 name = "Qwen Max"
 modality = "text"
-status = "active"
+status = "deprecated"
 context = 32768
 max_output = 8192
 knowledge_cutoff = "2024-04"
@@ -10,16 +10,18 @@ release_date = "2024-04-03"
 [pricing]
 input_per_mtok = 1.6
 output_per_mtok = 6.4
+cache_read_per_mtok = 0.32
 
 [capabilities]
 tool_call = true
 reasoning = false
+structured_output = true
 vision = false
 pdf_input = false
-caching = false
+caching = true
 
 [source]
 url = "https://models.dev"
-as_of = "2026-08-22"
+as_of = "2026-12-05"
 note = "synced from models.dev (MIT)"
 

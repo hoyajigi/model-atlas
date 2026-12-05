@@ -6,12 +6,12 @@ modality = "text"
 open_weights = true
 hf_id = "deepseek-ai/DeepSeek-V3-0324"
 license = "mit"
-params = 684531386000
+params = 684489845504
 active_params = 37000000000
 context = 131072
 release_date = "2025-03-24"
-hf_downloads_30d = 1092552
-hf_likes = 3160
+hf_downloads_30d = 125857
+hf_likes = 3145
 
 [architecture]
 n_layers = 61
@@ -25,7 +25,7 @@ moe_active_experts = 8
 
 [source]
 url = "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324"
-as_of = "2026-08-22"
+as_of = "2026-12-05"
 note = "synced from HF Hub API"
 
 [benchmarks.lmarena-text]

@@ -1,0 +1,25 @@
+model_id = "qwen-flash-character"
+name = "Qwen Flash Character"
+modality = "text"
+status = "active"
+context = 32768
+max_output = 32768
+release_date = "2026-01-13"
+
+[pricing]
+input_per_mtok = 0.05
+output_per_mtok = 0.4
+cache_read_per_mtok = 0.01
+
+[capabilities]
+tool_call = false
+reasoning = false
+vision = false
+pdf_input = false
+caching = true
+
+[source]
+url = "https://models.dev"
+as_of = "2026-12-05"
+note = "synced from models.dev (MIT)"
+

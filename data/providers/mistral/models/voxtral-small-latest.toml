@@ -2,7 +2,7 @@ model_id = "voxtral-small-latest"
 name = "Voxtral Small (latest)"
 modality = "text"
 status = "active"
-context = 32000
+context = 32768
 max_output = 32000
 release_date = "2025-07-15"
 
@@ -13,12 +13,13 @@ output_per_mtok = 0.3
 [capabilities]
 tool_call = true
 reasoning = false
+structured_output = true
 vision = false
-pdf_input = false
+pdf_input = true
 caching = false
 
 [source]
 url = "https://models.dev"
-as_of = "2026-08-22"
+as_of = "2026-12-05"
 note = "synced from models.dev (MIT)"
 
