@@ -1,25 +1,27 @@
 model_id = "qwen3-coder-flash"
 name = "Qwen3 Coder Flash"
 modality = "text"
-status = "active"
+status = "deprecated"
 context = 1000000
 max_output = 65536
-knowledge_cutoff = "2025-04"
 release_date = "2025-07-28"
 
 [pricing]
 input_per_mtok = 0.3
 output_per_mtok = 1.5
+cache_read_per_mtok = 0.06
+cache_write_per_mtok = 0.375
 
 [capabilities]
 tool_call = true
 reasoning = false
+structured_output = true
 vision = false
 pdf_input = false
-caching = false
+caching = true
 
 [source]
 url = "https://models.dev"
-as_of = "2026-08-22"
+as_of = "2026-12-05"
 note = "synced from models.dev (MIT)"
 

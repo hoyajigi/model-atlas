@@ -1,16 +1,16 @@
 model_id = "gemini-2.5-pro"
 name = "Gemini 2.5 Pro"
 modality = "text"
-status = "active"
+status = "deprecated"
 context = 1048576
 max_output = 65536
 knowledge_cutoff = "2025-01"
 release_date = "2025-06-17"
 
 [pricing]
-input_per_mtok = 1.25
-output_per_mtok = 10
-cache_read_per_mtok = 0.125
+input_per_mtok = 0.75
+output_per_mtok = 3.75
+cache_read_per_mtok = 0.075
 
 [capabilities]
 tool_call = true
@@ -22,6 +22,6 @@ caching = true
 
 [source]
 url = "https://models.dev"
-as_of = "2026-08-22"
+as_of = "2026-12-05"
 note = "synced from models.dev (MIT)"
 
